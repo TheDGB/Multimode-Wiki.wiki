@@ -93,7 +93,7 @@ Here we will inform you about all the commands available within the Multimode Co
 | `multimode_extendfragstep`                    | `10`                 | Number of additional frags when map is extended                                    |
 | `multimode_extendeverytime`                   | `0`                  | Allow extending the map multiple times in consecutive votes. 0 = only once per map.|
 
-#### Vote Sounds Convars
+#### Random Cycle Convars
 
 | **ConVars**                                   | **Default Value**    | **Description**                                                                                                      |
 |-----------------------------------------------|----------------------|----------------------------------------------------------------------------------------------------------------------|
