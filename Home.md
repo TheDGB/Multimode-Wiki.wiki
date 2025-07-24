@@ -62,7 +62,7 @@ When running the plugin on the server, the plugin itself creates a CFG inside th
 
 Where we will have all the commands to configure and executed when the plugin is started.
 
-To see all the commands of our plugin, you can view in: [Multimode Core Commands Wiki](https://github.com/TheDGB/multimode_core/wiki/Multimode-Core-Commands)
+To see all the commands of our plugin, you can view in: [Multimode Core Commands Wiki](https://github.com/TheDGB/Multimode-Wiki/wiki/Multimode-Core-Commands)
 
 ## Configuring Multimode Core Map Cycle
 
