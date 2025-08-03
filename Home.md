@@ -142,6 +142,8 @@ I will share the example within this wiki...
 }
 ```
 
+## Map Cycle Commands
+
 Some commands to place within the group or maps of your available gamemode are:
 
 ```"command" "command here"```
