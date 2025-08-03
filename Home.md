@@ -146,14 +146,29 @@ Some commands to place within the group or maps of your available gamemode are:
 
 ```"command" "command here"```
 
+Command executes a command on the server when this map is initialized and with the command defined in the map cycle of the voted map...
+
+Remember that this "command" command only works with the exact map name; server maps can be easily ignored. Now, for workshop maps, you need to enter the exact map name for it to work, as the gamemode voter only analyzes maps that are actually on the server...
+
 ```"display" "Name a map here"```
+
+Display, custom display shows a new name of items for voting and in general everything involving the name of the gamemode and the map, removing the name of the map and putting a new custom one...
 
 ```"enabled" "1 / 0"```
 
+Enabled, it activates and deactivates the mode for everyone, including administrators... (unless forced)
+
 ```"adminonly" "1 / 0"```
+
+Adminonly, activates and deactivates the admin only mode of the mode or map, only administrators can use this mode or map in their votes or force this map or gamemode...
 
 ```"maxplayers" "Def"```
 
+Maxplayers, the maximum number of players for this map or gamemode...
+
 ```"minplayers" "Def"```
 
-As this plugin is under development, still in beta, we will have to make more commands for the map cycle, so stay tuned for updates!
+Minplayers, the minimum number of players for this map or gamemode...
+
+> [!IMPORTANT]\
+> **As this plugin is under development, still in beta, we will have to make more commands for the map cycle, so stay tuned for updates!**
