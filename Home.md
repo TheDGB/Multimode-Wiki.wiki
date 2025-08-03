@@ -12,6 +12,7 @@ Before using our plugin, please check the plugin compatibility for the following
 
 - Team Fortress 2
 - Counter-Strike Source
+- Half-Life 2 Deathmatch
 - Left 4 Dead 2 (Not Tested)
 - Left 4 Dead 1 (Not Tested)
 
@@ -103,7 +104,7 @@ I will share the example within this wiki...
 
                         "workshop/tf2ware_ultimate.ugc3413262999" // Supports workshop maps
                         {
-                               "command" "exec test.cfg" // Commands, do not work on workshop maps, we will still fix this in the next update, to make the map settings work, you need to make your own map cfg inside the folder "/gamedir/cfg/workshop/tf2ware_ultimate.ugc3413262999.cfg", the game itself will execute this cfg when the map is initialized
+                               "command" "exec test.cfg" // Commands, now functional, but must be the same as the name used to initialize the map on the server, for example "workshop/tf2ware_ultimate.ugc3413262999", maps with only the id do not work, "workshop/3413262999".
                                "display" "TF2 Ware Ultimate" // Display, displays work for workshop maps. 
                         }
 		} // Close the maps tab...
