@@ -42,14 +42,17 @@ Here we will inform you about all the commands available within the Multimode Co
 | `multimode_cooldown`                          | `1`               | Enable or disable cooldown between votes                      |
 | `multimode_cooldown_time`                     | `10`              | Cooldown time in seconds between votes                        |
 
+	
 #### End Vote Convars
 
-| **ConVars**                                   | **Default Value** | **Description**                                                                     |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------------------------|
-| `multimode_endvote_enabled`                   | `1`               | Enables automatic end vote when the remaining map time reaches the configured limit.|
-| `multimode_endvote_min`                       | `6`               | Minutes remaining to start automatic voting.                                        |
-| `multimode_endvotetype`                       | `1`               | Voting Type for End Vote: 1 - Next Map, 2 - Next Round, 3 - Instant                 |
-| `multimode_endvotedebug`                      | `0`               | Enables/disables detailed End Vote logs                                             |
+| **ConVars**                                   | **Default Value** | **Description**                                                                           |
+|-----------------------------------------------|-------------------|-------------------------------------------------------------------------------------------|
+| `multimode_endvote_enabled`                   | `1`               | Enables automatic end vote when the remaining map time reaches the configured limit.      |
+| `multimode_endvote_min`                       | `6`               | Specifies minutes remaining to start automatic voting. (mp_timelimit 0 = Disabled)        |
+| `multimode_endvote_rounds`                    | `4`               | Specifies when to start voting based on the remaining rounds. (mp_maxrounds 0 = Disabled) |
+| `multimode_endvote_frags`                     | `20`              | Specifies when to start voting based on remaining frags. (mp_fraglimit 0 = Disabled)      |
+| `multimode_endvotetype`                       | `1`               | Voting Type for End Vote: 1 - Next Map, 2 - Next Round, 3 - Instant                       |
+| `multimode_endvotedebug`                      | `0`               | Enables/disables detailed End Vote logs                                                   |
 
 #### Nominate Convars
 
