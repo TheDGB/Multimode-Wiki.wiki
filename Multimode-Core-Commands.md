@@ -107,8 +107,6 @@ Here we will inform you about all the commands available within the Multimode Co
 
 | **ConVars**                                   | **Default Value** | **Description**                                                                                                                                                |
 |-----------------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `multimode_commandsnodelay`                   | `1`               | Execute commands immediately without delay when starting the map                                                                                               |
-| `multimode_commandsdelay`                     | `0.5`             | Delay to execute commands after map loading                                                                                                                    |
 | `multimode_logs`                              | `1`               | Enables and disables Multimode Core logs, when enabled, a new file will be created in sourcemod/logs/multimode_logs.txt and server messages in server console. |
 
 ## Multimode Extra Commands
