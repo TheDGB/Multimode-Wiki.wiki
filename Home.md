@@ -158,7 +158,8 @@ Pre-command executes a command when the map is finished, when it is on the game 
 
 Vote-command executes a command when the map is selected in the vote...
 
-Remember that this commands only works with the exact map name; server maps can be easily ignored. Now, for workshop maps, you need to enter the exact map name for it to work, as the gamemode voter only analyzes maps that are actually on the server...
+> [!IMPORTANT]\
+> **Remember that this commands only works with the exact map name; server maps can be easily ignored. Now, for workshop maps, you need to enter the exact map name for it to work, as the gamemode voter only analyzes maps that are actually on the server...**
 
 ```"display" "Name a map here"```
 
