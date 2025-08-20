@@ -16,7 +16,7 @@ Here we will inform you about all the commands available within the Multimode Co
 
 | **ConVars**                                   | **Default Value** | **Description**                                                                                              |
 |-----------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------|
-| `multimode_votetime`                          | `20`              | Vote duration in seconds                                                                                     |
+| `multimode_vote_time`                          | `20`              | Vote duration in seconds                                                                                     |
 | `multimode_vote_random`                       | `1`               | When enabled, all voting items are randomly drawn. When disabled, the map cycle order is used as normal.     |
 | `multimode_vote_groupexclude`                 | `0`               | Number of recently played gamemodes to exclude from normal votes (0= Disabled)                               |
 | `multimode_vote_mapexclude`                   | `2`               | Number of recently played maps to exclude from normal votes (0= Disabled)                                    |
