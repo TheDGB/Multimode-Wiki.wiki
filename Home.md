@@ -150,6 +150,14 @@ Some commands to place within the group or maps of your available gamemode are:
 
 Command executes a command on the server when this map is initialized and with the command defined in the map cycle of the voted map...
 
+```"pre-command" "command here"```
+
+Pre-command executes a command when the map is finished, when it is on the game over screen...
+
+```"vote-command" "command here"```
+
+Vote-command executes a command when the map is selected in the vote...
+
 Remember that this "command" command only works with the exact map name; server maps can be easily ignored. Now, for workshop maps, you need to enter the exact map name for it to work, as the gamemode voter only analyzes maps that are actually on the server...
 
 ```"display" "Name a map here"```
