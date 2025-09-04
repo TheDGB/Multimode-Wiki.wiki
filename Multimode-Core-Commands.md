@@ -42,6 +42,13 @@ Here we will inform you about all the commands available within the Multimode Co
 | `multimode_cooldown`                          | `1`               | Enable or disable cooldown between votes                      |
 | `multimode_cooldown_time`                     | `10`              | Cooldown time in seconds between votes                        |
 
+#### Countdown
+
+| **ConVars**                                   | **Default Value** | **Description**                                               |
+|-----------------------------------------------|-------------------|---------------------------------------------------------------|
+| `multimode_countdown`                         | `1`               | Enable/disable the end vote countdown messages                |
+| `multimode_countdown_filename`                | `countdown.txt`   | Name of the countdown configuration file                      |
+
 	
 #### End Vote Convars
 
