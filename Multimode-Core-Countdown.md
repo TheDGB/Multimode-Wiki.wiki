@@ -2,9 +2,10 @@
 
 We will be covering a new wiki about our new countdown mechanism, which displays messages and events when the end vote is about to happen...
 
-## Configuring Multimode Core Countdown
+> [!IMPORTANT]\
+> **This feature is still in beta, any bugs, please report, it will help a lot!**
 
-As for the new cooldown mechanism, we'll talk about how to configure and use it.
+## Installing Countdown
 
 When you download the Multimode Core project, you automatically download the cooldowns as well, check your folder if it contains cooldown.txt...
 
@@ -16,5 +17,86 @@ When you download the Multimode Core project, you automatically download the coo
         ├──────────────────── 
 ```
 
+If you have this file on the server, you can now use cooldowns!
 
+## Configuring Multimode Core Countdown
 
+As for the new cooldown mechanism, we'll talk about how to configure and use it.
+
+Looking at the file, let's see some of the contents inside:
+
+```
+"Countdown"
+{
+    "TimeLeft" // Tab for end vote timeleft notifications...
+    {
+        "600" // Send a message in 10 minutes when the end vote is happening.
+        {
+            "hint"    "[Multimode Core] {TIME} minutes until voting begins, get ready!" // Send a message in hint.
+            "chat"    "{green}[Multimode Core] {default}{TIME} minutes until voting begins, {olive}get ready!" // Send a message in chat.
+            "center"  "[Multimode Core] {TIME} minutes until voting begins, get ready!" // Send a message in the center of the screen.
+            "sound"   "buttons/blip1.wav" // Plays a sound when this message is transmitted to the server.
+        }
+    
+        "10;1" // Countsdown from 10 to 1 second when the end vote is happening.
+        {
+            "hint"    "[Multimode Core] {TIME} minutes until voting begins!"
+            "chat"    "{green}[Multimode Core] {default}{TIME} minutes until voting {olive}begins!"
+        }
+
+        ...
+    }
+	
+    "Frags" // Tab for end vote frag notifications
+    {
+        "30"
+        {
+            "hint"    "[Multimode Core] {FRAGS} Frags until voting begins!"
+        }
+
+        ...
+    }
+
+    "Rounds" // Tab for end vote round notifications
+    {
+        "3"
+        {
+            "hint"    "[Multimode Core] {ROUNDS} More rounds until voting begins, get ready!"
+        }
+
+        ...
+    }
+}
+```
+
+# Cooldowns Commands
+
+```"chat" "message"``` 
+
+Send a message in chat, you can color as you wish, visit the website [More Colors Website](https://www.doctormckay.com/morecolors.php) for colors...
+
+```"hint" "message"``` 
+
+Send a message in hint box.
+
+```"center" "message"``` 
+
+Send a message in the center of the screen.
+
+```"sound" "buttons/blip1.wav"``` 
+
+Plays a sound when the defined message has been transmitted on the server, it can be any sound, whether custom or standard in the game, it will be automatically precache
+
+# Cooldowns Messages Type
+
+```"{TIME}"``` 
+
+Shows the time remaining for the end vote to happen.
+
+```"{FRAGS}"``` 
+
+Shows the frags remaining for the end vote to happen.
+
+```"{ROUNDS}"``` 
+
+Shows the rounds remaining for the end vote to happen.
