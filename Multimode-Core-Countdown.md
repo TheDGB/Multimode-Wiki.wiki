@@ -17,11 +17,15 @@ When you download the Multimode Core project, you automatically download the coo
         ├──────────────────── 
 ```
 
+> ***(Warning: You can change the file type or file name to anything with the command "multimode_countdown_filename", default file name "countdown.txt".)***
+
 If you have this file on the server, you can now use cooldowns!
 
 ## Configuring Multimode Core Countdown
 
-As for the new countdown mechanism, we'll talk about how to configure and use it.
+As for the new countdown mechanism, we'll talk about how to configure and use it
+
+> ***(Warning: If you want to disable the feature, you can use the command "multimode_countdown 0" to disable it)***
 
 Looking at the file, let's see some of the contents inside:
 
