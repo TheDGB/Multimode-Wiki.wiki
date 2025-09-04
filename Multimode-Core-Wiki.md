@@ -48,7 +48,6 @@ With the Multimode Core installed in your computer, drop all the necessary files
             └── include/
                 └── multimode/
                     ├── base.inc
-                    └── votemanager.inc
 ```
 
 If everything is ok, congratulations! You have installed the multimode core!
