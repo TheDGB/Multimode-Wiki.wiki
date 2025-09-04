@@ -21,7 +21,7 @@ If you have this file on the server, you can now use cooldowns!
 
 ## Configuring Multimode Core Countdown
 
-As for the new cooldown mechanism, we'll talk about how to configure and use it.
+As for the new countdown mechanism, we'll talk about how to configure and use it.
 
 Looking at the file, let's see some of the contents inside:
 
@@ -69,7 +69,7 @@ Looking at the file, let's see some of the contents inside:
 }
 ```
 
-# Cooldowns Commands
+# Countdown Commands
 
 ```"chat" "message"``` 
 
@@ -87,7 +87,7 @@ Send a message in the center of the screen.
 
 Plays a sound when the defined message has been transmitted on the server, it can be any sound, whether custom or standard in the game, it will be automatically precache
 
-# Cooldowns Messages Type
+# Countdown Messages Type
 
 ```"{TIME}"``` 
 
