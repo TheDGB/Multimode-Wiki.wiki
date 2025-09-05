@@ -46,6 +46,7 @@ Looking at the file, let's see some of the contents inside:
         {
             "hint"    "[Multimode Core] {TIME} minutes until voting begins!"
             "chat"    "{green}[Multimode Core] {default}{TIME} minutes until voting {olive}begins!"
+            "sound"   "buttons/blip{TIME}.wav" // Plays a sound with the remaining time, great for specific audio sequences... works for {ROUNDS} and {FRAGS}.
         }
 
         ...
