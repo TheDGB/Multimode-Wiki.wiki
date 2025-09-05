@@ -40,7 +40,6 @@ Looking at the file, let's see some of the contents inside:
             "chat"    "{green}[Multimode Core] {default}{TIME} minutes until voting begins, {olive}get ready!" // Send a message in chat.
             "center"  "[Multimode Core] {TIME} minutes until voting begins, get ready!" // Send a message in the center of the screen.
             "sound"   "buttons/custom1.wav" // Plays a sound when this message is transmitted to the server.
-            "sound_download"   "1" // If your sound is custom, use the "sound_download" command to add it to the downloads table.
         }
     
         "10;1" // Countsdown from 10 to 1 second when the end vote is happening.
@@ -92,10 +91,6 @@ Send a message in the center of the screen.
 ```"sound" "buttons/blip1.wav"``` 
 
 Plays a sound when the defined message has been transmitted on the server, it can be any sound, whether custom or standard in the game, it will be automatically precache
-
-```"sound_download" "Pref (1 or 0)"```
-
-Adds the sound to the download table on the server, great for custom sounds...
 
 # Countdown Messages Type
 
