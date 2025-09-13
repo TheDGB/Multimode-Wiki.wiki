@@ -147,6 +147,10 @@ I will share the example within this wiki...
 
 Some commands to place within the group or maps of your available gamemode are:
 
+```"maps_invote" "Def"```
+
+Invote item limit of map or game mode for votes...
+
 ```"command" "command here"```
 
 Command executes a command on the server when this map is initialized and with the command defined in the map cycle of the voted map...
