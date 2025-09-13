@@ -31,6 +31,7 @@ Our plugin needs some dependencies to work, install the dependencies to make the
 - [Sourcemod 1.12+](https://www.sourcemod.net/downloads.php)
 - [Discord API](https://github.com/Cruze03/sourcemod-discord/tree/master)
 - [More Colors](https://github.com/DoctorMcKay/sourcemod-plugins/blob/master/scripting/include/morecolors.inc)
+- [Native Votes](https://github.com/sapphonie/sourcemod-nativevotes-updated/tree/master)
 
 With the Multimode Core installed in your computer, drop all the necessary files into the "/gamedir/addons/sourcemod" folder, the installation order should be like this:
 
