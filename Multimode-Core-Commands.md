@@ -11,6 +11,7 @@ Here we will inform you about all the commands available within the Multimode Co
 |-----------------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `multimode_enabled`                           | `1`               | Enable the multimode voting system                                                                                                                             |
 | `multimode_method`                            | `1`               | Voting method: 1=Groups then maps, 2=Only groups (random map), 3=Only maps (all groups)                                                                        |
+| `multimode_nativevotes`                            | `0`               | Enable/disable NativeVotes support for votes (1 = Enabled, 0 = Disabled)                                                                        |
 
 #### Vote Configuration
 
