@@ -18,6 +18,56 @@ Before using our plugin, please check the plugin compatibility for the following
 
 > ***(Warning: Remembering that this plugin is completely in beta and you need permission from the owner to use it on your server.)***
 
+# Features.
+
+### Multimode Administration
+
+Contains an administration menu for multimode with useful options for administrators such as forcing a map, starting an administrator or normal vote, and forcing a separate vote for just that group/subgroup.
+
+### Multi Choose Map Chooser
+
+Multimode Core was made to focus on multimode servers and to be a great alternative map chooser for developers to use, you can choose between doing a map cycle of groups and maps or just maps.
+
+### Sub Groups
+
+Subgroups are useful for voting with multiple choices, having two votes between groups and subgroups, if you are looking for this, you have found the right place.
+
+### Rock The Vote
+
+Multimode Core contains its own rock the vote system, users can choose to force a vote to vote for the gamemodes or maps they want.
+
+### Nominations
+
+Multimode has its own nominate system focused on groups of gamemodes and maps to appear in the next vote if a user selects not to nominate, you can nominate groups, subgroups and maps to appear in the next vote, containing only one nomination per map (this limit can be turned off).
+
+### End Vote System
+
+Multimode contains its own automatic end vote system, which creates a vote when a certain limit is reached, whether by time limit, frags or rounds.
+
+### Run Off Votes
+
+The Multimode core has run-off votes. When a vote does not reach the required percentage of players for an option to win, or when there is a tie between items, a run-off vote starts with only those items, aiming to achieve a fair result.
+
+### Random Cycle
+
+The Multimode core has a random cycle system, where it chooses a random group, subgroup and map to define as the next map, either in the next round or when a map is initialized.
+
+### Vote Open/Close Sounds
+
+Multimode Core contain customizable sounds for opening vote and closing vote.
+
+### Workshop Support
+
+Multimode Core contains support for workshop maps, and is the easiest way to configure workshop maps, great for cloud maps.
+
+### Dynamic Countdown System
+
+Multimode Core contains a dynamic countdown system involving end vote, useful for showing players that an end vote is about to take place.
+
+### Discord Support
+
+Multimode Core has support for discord, with support for dynamic third-party applications that is fully customizable and accessible for all developers to use.
+
 ## Installing Multimode Core
 
 This is a tutorial on how to install Multimode Core.
