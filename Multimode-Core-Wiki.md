@@ -20,6 +20,8 @@ Before using our plugin, please check the plugin compatibility for the following
 
 # Features
 
+Here you can find some of the things that the multimode core contains, it's worth taking a look!
+
 ### Multimode Administration
 
 Contains an administration menu for multimode with useful options for administrators such as forcing a map, starting an administrator or normal vote, and forcing a separate vote for just that group/subgroup.
