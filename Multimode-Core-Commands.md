@@ -132,7 +132,6 @@ Here we will inform you about all the commands available within the Multimode Co
 
 As an extra, we will also show the Multimode Extra and Multimode Discord commands
 
-
 ### Multimode Extra Convars
 
 #### Client Commands
