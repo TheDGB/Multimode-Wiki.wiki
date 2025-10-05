@@ -58,6 +58,10 @@ The Multimode core has a random cycle system, where it chooses a random group, s
 
 Multimode Core contain customizable sounds for opening vote and closing vote.
 
+### Native Votes Support
+
+Multimode Core contains support for native votes that use the L4D/L4D2/TF2/CSGO built-in vote screens.
+
 ### Workshop Support
 
 Multimode Core contains support for workshop maps, and is the easiest way to configure workshop maps, great for cloud maps.
