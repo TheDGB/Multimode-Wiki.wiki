@@ -141,3 +141,18 @@ As an extra, we will also show the Multimode Extra client commands
 |-----------------------------------------------|-------------------------------------|
 | `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
 | `sm_currentgamemode`                          | Shows the server's current gamemode |
+
+### Multimode Discord Convars
+
+#### Discord Integration
+
+| **ConVars**                                   | **Default Value** | **Description**                                                                 |
+|-----------------------------------------------|-------------------|---------------------------------------------------------------------------------|
+| `multimode_discord`                           | `1`               | Enable sending messages to Discord when a vote is successful                    |
+| `multimode_discordwebhook`                    | `https://discord.com/api/webhooks/...`     | Discord webhook URL to send messages to                                         |
+| `multimode_discordvotestart`                  | `1`               | Enable Discord webhook for vote start notifications                             |
+| `multimode_discordgamemodechanged`            | `1`               | Enable Discord webhook for gamemode change notifications                        |
+| `multimode_discordvoteresults`                | `1`               | Enable Discord webhook for vote result notifications                            |
+| `multimode_discordextend`                     | `1`               | Enable Discord webhook for vote extension notifications                         |
+| `multimode_discordrunoff`                     | `1`               | Enable Discord webhook for runoff vote notifications                            |
+| `multimode_discordfailed`                     | `1`               | Enable Discord webhook for failed vote notifications                            |
