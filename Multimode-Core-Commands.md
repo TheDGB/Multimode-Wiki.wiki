@@ -25,6 +25,16 @@ Here we will inform you about all the commands available within the Multimode Co
 | `multimode_voteadmin_groupexclude`            | `0`               | Number of recently played gamemodes to exclude from admin votes (0= Disabled)                                |
 | `multimode_voteadmin_mapexclude`              | `2`               | Number of recently played maps to exclude from admin votes (0= Disabled)                                     |
 
+#### Runoff Configuration
+
+| **ConVars**                                   | **Default Value** | **Description**                                                                                              |
+|-----------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------|
+| `multimode_runoff`                            | `1`               | Enable runoff system for ties or when no option reaches the threshold                                        |
+| `multimode_runoff_threshold`                  | `0.6`             | Minimum percentage of votes an option needs to win directly (0.0 to disable threshold check)                 |
+| `multimode_runoff_votefailed`                 | `0`               | What to do if runoff vote fails: 0= Pick first option, 1= Do Nothing                                         |
+| `multimode_runoff_invotelimit`                | `3`               | Maximum number of items to include in a runoff vote                                                          |
+| `multimode_runoff_votelimit`                  | `3`               | Maximum number of runoff votes allowed per map to prevent infinite loops                                     |
+
 #### Rock The Vote Convars
 
 | **ConVars**                                   | **Default Value** | **Description**                                               |
