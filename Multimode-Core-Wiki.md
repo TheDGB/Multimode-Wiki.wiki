@@ -18,7 +18,7 @@ Before using our plugin, please check the plugin compatibility for the following
 
 > ***(Warning: Remembering that this plugin is completely in beta and you need permission from the owner to use it on your server.)***
 
-# Features.
+# Features
 
 ### Multimode Administration
 
