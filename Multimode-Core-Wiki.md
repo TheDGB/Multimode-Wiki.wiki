@@ -143,6 +143,57 @@ I will share the example within this wiki...
 }
 ```
 
+## Configuring Sub Group map cycle.
+
+Along with the map cycle configuration, we have subgroups, subgroups is useful for groups in another group, providing more customization for voting.
+
+This will change the entire voting process of this group, from gamemode and map voting to gamemode voting, to subgroup voting and subgroup map voting.
+
+But don't worry, the voting process will only change if that specific group is voted. Now, groups that only have maps will follow the same voting process as desired.
+
+```
+"Mapcycle"
+{
+	"Test Gamemode"
+    {
+	    "enabled" "1"
+		
+    	"subgroup" // Sub Groups, you add a subgroup and then a map, this will create another vote.
+    	{
+	    	"Test Gamemode Sub Group 1" // The subgroup that contains a map for subgroup voting within that group.
+        	{
+	        	"enabled" "1"
+		
+    	    	"maps" // The maps of this sub group.
+    	    	{
+					"testmap_subgroup1"
+					{
+						"command"		"command" "exec server.cfg"
+						"display"		"Test Map Sub Group"
+					}
+		    	}
+			}
+			
+	    	"Test Gamemode Sub Group 2"
+        	{
+	        	"enabled" "1"
+		
+    	    	"maps"
+    	    	{
+					"testmap_subgroup2"
+					{
+						"command"		"command" "exec server.cfg"
+						"display"		"Test Map Sub Group 2"
+					}
+		    	}
+			}
+			
+			... // add more as needed.
+		}
+	}
+}
+```
+
 ## Map Cycle Commands
 
 Some commands to place within the group or maps of your available gamemode are:
