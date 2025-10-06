@@ -295,7 +295,7 @@ Invote item limit of map for votes...
 
 ```"subgroups_invote" "Def"```
 
-Set the invote subgroup item limit for subgroup votes.
+Set the invote subgroup item limit for subgroup votes, only works for "subgroup" sections.
 
 ```"nominate_frags" "Def"```
 
