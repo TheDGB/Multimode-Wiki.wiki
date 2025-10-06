@@ -293,5 +293,13 @@ Minplayers, the minimum number of players for this map or gamemode...
 
 Invote item limit of map for votes...
 
+```"subgroups_invote" "Def"```
+
+Set the invote subgroup item limit for subgroup votes.
+
+```"nominate_frags" "Def"```
+
+Restrict players nominations of a group, subgroup or maps by admin frags.
+
 > [!IMPORTANT]\
 > **As this plugin is under development, still in beta, we will have to make more commands for the map cycle, so stay tuned for updates!**
