@@ -123,15 +123,13 @@ Here we will inform you about all the commands available within the Multimode Co
 | `multimode_randomcycle_enabled`               | `1`                  | Enable/disable or Random Cycle                                                                                       |
 | `multimode_randomcycle_type`                  | `1`                  | Random Cycle Type: 1-Selects at the beginning of the map, 2-Selects when there is no next map at the end of the map. |
 
-#### Client Commands
+#### Admin Commands
 
 | **Commands**                                  | **Description**                     |
 |-----------------------------------------------|-------------------------------------|
 | `multimode_reload`                            | Reloads gamemodes configuration   |
 | `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
 | `sm_setnextmap`                               | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `sm_forcemode`                                | Force game mode and map |
-| `sm_testvote`                                 | Start Voting Mode/Map Testing Voting |
 | `sm_votecancel`                               | Cancel the current MultiMode vote |
 | `sm_mmcancelvote`                             | Cancel the current MultiMode vote (ALT) |
 
