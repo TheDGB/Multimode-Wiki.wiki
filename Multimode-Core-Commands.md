@@ -148,7 +148,7 @@ As an extra, we will also show the Multimode Extra and Multimode Discord command
 | `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
 | `sm_currentgamemode`                          | Shows the server's current gamemode |
 
-### Multimode Discord Convars
+## Multimode Discord Convars
 
 #### Discord Integration
 
