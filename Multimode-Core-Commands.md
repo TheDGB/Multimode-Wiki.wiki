@@ -10,6 +10,7 @@ Here we will inform you about all the commands available within the Multimode Co
 | **ConVars**                                   | **Default Value** | **Description**                                                                                                                                                |
 |-----------------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `multimode_enabled`                           | `1`               | Enable the multimode voting system                                                                                                                             |
+| `multimode_logs`                              | `1`               | Enables and disables Multimode Core logs, when enabled, a new file will be created in sourcemod/logs/multimode_logs.txt and server messages in server console. |
 | `multimode_method`                            | `1`               | Voting method: 1=Groups then maps, 2=Only groups (random map), 3=Only maps (all groups)                                                                        |
 | `multimode_nativevotes`                            | `0`               | Enable/disable NativeVotes support for votes (1 = Enabled, 0 = Disabled)                                                                        |
 
@@ -122,11 +123,18 @@ Here we will inform you about all the commands available within the Multimode Co
 | `multimode_randomcycle_enabled`               | `1`                  | Enable/disable or Random Cycle                                                                                       |
 | `multimode_randomcycle_type`                  | `1`                  | Random Cycle Type: 1-Selects at the beginning of the map, 2-Selects when there is no next map at the end of the map. |
 
-#### Extra Commands
+#### Client Commands
 
-| **ConVars**                                   | **Default Value** | **Description**                                                                                                                                                |
-|-----------------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `multimode_logs`                              | `1`               | Enables and disables Multimode Core logs, when enabled, a new file will be created in sourcemod/logs/multimode_logs.txt and server messages in server console. |
+| **Commands**                                  | **Description**                     |
+|-----------------------------------------------|-------------------------------------|
+| `multimode_reload`                            | Reloads gamemodes configuration   |
+| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
 
 ## Multimode Extra Commands
 
