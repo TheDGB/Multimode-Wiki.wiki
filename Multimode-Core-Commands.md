@@ -129,12 +129,11 @@ Here we will inform you about all the commands available within the Multimode Co
 |-----------------------------------------------|-------------------------------------|
 | `multimode_reload`                            | Reloads gamemodes configuration   |
 | `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `sm_setnextmap`                               | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
+| `sm_forcemode`                                | Force game mode and map |
+| `sm_testvote`                                 | Start Voting Mode/Map Testing Voting |
+| `sm_votecancel`                               | Cancel the current MultiMode vote |
+| `sm_mmcancelvote`                             | Cancel the current MultiMode vote (ALT) |
 
 ## Multimode Extra Commands
 
