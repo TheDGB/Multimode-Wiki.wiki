@@ -128,6 +128,7 @@ Here we will inform you about all the commands available within the Multimode Co
 
 | **Commands**                                  | **Description**                              |
 |-----------------------------------------------|----------------------------------------------|
+| `multimode_version`                           | Displays the current Multimode Core version  |
 | `sm_rtv`                                      | Rock The Vote                                |
 | `sm_rockthevote`                              | Rock The Vote (ALT)                          |
 | `sm_nominate`                                 | Nominate a gamemode and map                  |
