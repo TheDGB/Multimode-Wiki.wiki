@@ -138,7 +138,7 @@ Here we will inform you about all the commands available within the Multimode Co
 | **Commands**                                  | **Description**                              |
 |-----------------------------------------------|----------------------------------------------|
 | `sm_rtv`                                      | Rock The Vote                                |
-| `sm_rockthevote                               | Rock The Vote (ALT)                          |
+| `sm_rockthevote`                              | Rock The Vote (ALT)                          |
 | `sm_nominate`                                 | Nominate a gamemode and map                  |
 | `sm_nom`                                      | Nominate a gamemode and map (ALT)            |
 | `sm_unnominate`                               | Remove one or all of your nominations.       |
