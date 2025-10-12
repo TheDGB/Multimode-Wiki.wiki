@@ -133,6 +133,17 @@ Here we will inform you about all the commands available within the Multimode Co
 | `sm_votecancel`                               | Cancel the current MultiMode vote |
 | `sm_mmcancelvote`                             | Cancel the current MultiMode vote (ALT) |
 
+#### Client Commands
+
+| **Commands**                                  | **Description**                     |
+|-----------------------------------------------|-------------------------------------|
+| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
+| `sm_currentgamemode`                          | Shows the server's current gamemode |
+| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
+| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
+| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
+
+
 ## Multimode Extra Commands
 
 As an extra, we will also show the Multimode Extra and Multimode Discord commands
