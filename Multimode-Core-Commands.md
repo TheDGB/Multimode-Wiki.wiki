@@ -86,17 +86,6 @@ Here we will inform you about all the commands available within the Multimode Co
 | `multimode_nominate_groupexclude`             | `0`               | Number of recently played maps to exclude from normal votes (0= Disabled)                                    |
 | `multimode_nominate_mapexclude`               | `2`               | Number of recently played maps to exclude from the menu (0= Disabled)                                        |
 | `multimode_nominate_sorted`                   | `2`               | Sorting mode for maps: 0= Alphabetical, 1= Random, 2= Map Cycle Order                                        |
- 
-#### Discord Support Convars
-
-| **ConVars**                                   | **Default Value**                     | **Description**                                                                 |
-|-----------------------------------------------|---------------------------------------|---------------------------------------------------------------------------------|
-| `multimode_discord`                           | `1`                                   | Enable sending a message to Discord when a vote is successful.                  |
-| `multimode_discordwebhook`                    | `https://discord.com/api/webhooks/...`| Discord webhook URL to send messages to.                                        |
-| `multimode_discordvoteresults`                | `1`                                   | Enable discord webhook vote results.                                            |
-| `multimode_discordextend`                     | `1`                                   | Enable discord webhook vote extensions.                                         |
-
-> ***(Example of a webhook link: https://discord.com/api/webhooks/...)***
 
 #### Vote Sounds Convars
 
@@ -176,3 +165,5 @@ As an extra, we will also show the Multimode Extra and Multimode Discord command
 | `multimode_discordextend`                     | `1`               | Enable Discord webhook for vote extension notifications                         |
 | `multimode_discordrunoff`                     | `1`               | Enable Discord webhook for runoff vote notifications                            |
 | `multimode_discordfailed`                     | `1`               | Enable Discord webhook for failed vote notifications                            |
+
+> ***(Example of a webhook link: https://discord.com/api/webhooks/...)***
