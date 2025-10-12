@@ -79,7 +79,9 @@ Here we will inform you about all the commands available within the Multimode Co
 | **ConVars**                                   | **Default Value** | **Description**                                                                                              |
 |-----------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------|
 | `multimode_nominate`                          | `1`               | Enables or disables the nominate system                                                                      |
+| `multimode_unnominate`                        | `1`               | Enables or disables the unnominate system.                                                                      |
 | `multimode_nominate_onechance`                | `1`               | Allows users to nominate only once per map                                                                   |
+| `multimode_nominate_onechance_absolute`       | `0`               | If 1, players do not get back their only nomination chance after removing a nomination. |
 | `multimode_nominate_selectedexclude`          | `0`               | Removes the nominated gamemode from the menu                                                                 |
 | `multimode_nominate_groupexclude`             | `0`               | Number of recently played maps to exclude from normal votes (0= Disabled)                                    |
 | `multimode_nominate_mapexclude`               | `2`               | Number of recently played maps to exclude from the menu (0= Disabled)                                        |
