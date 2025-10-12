@@ -289,6 +289,14 @@ Maxplayers, the maximum number of players for this map or gamemode...
 
 Minplayers, the minimum number of players for this map or gamemode...
 
+```"min_time" "Def"```
+
+Min_Time, the real-life time range in which the group, subgroup, or map will be active.
+
+```"max_time" "Def"```
+
+Max_Time, outside of this range, the content will be automatically disabled.
+
 ```"maps_invote" "Def"```
 
 Invote item limit of map for votes...
