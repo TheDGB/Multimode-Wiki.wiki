@@ -135,13 +135,16 @@ Here we will inform you about all the commands available within the Multimode Co
 
 #### Client Commands
 
-| **Commands**                                  | **Description**                     |
-|-----------------------------------------------|-------------------------------------|
-| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
-| `sm_currentgamemode`                          | Shows the server's current gamemode |
-| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
-| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
-| `sm_nextgamemode`                             | Shows the next scheduled gamemode   |
+| **Commands**                                  | **Description**                              |
+|-----------------------------------------------|----------------------------------------------|
+| `sm_rtv`                                      | Rock The Vote                                |
+| `sm_rockthevote                               | Rock The Vote (ALT)                          |
+| `sm_nominate`                                 | Nominate a gamemode and map                  |
+| `sm_nom`                                      | Nominate a gamemode and map (ALT)            |
+| `sm_unnominate`                               | Remove one or all of your nominations.       |
+| `sm_unnom`                                    | Remove one or all of your nominations. (ALT) |
+| `sm_quickunnominate`                          | Quickly remove all your nominations.         |
+| `sm_quickunnom`                               | Quickly remove all your nominations. (ALT)   |
 
 
 ## Multimode Extra Commands
