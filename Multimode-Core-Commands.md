@@ -125,13 +125,13 @@ Here we will inform you about all the commands available within the Multimode Co
 
 #### Admin Commands
 
-| **Commands**                                  | **Description**                     |
-|-----------------------------------------------|-------------------------------------|
-| `multimode_reload`                            | Reloads gamemodes configuration   |
-| `multimode_setnextmap`                        | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `sm_setnextmap`                               | Sets the next map. Usage: <map> <timing> [group] [subgroup] |
-| `sm_votecancel`                               | Cancel the current MultiMode vote |
-| `sm_mmcancelvote`                             | Cancel the current MultiMode vote (ALT) |
+| **Commands**                                  | **Description**                                             |
+|-----------------------------------------------|-------------------------------------------------------------|
+| `multimode_reload`                            | Reloads gamemodes configuration                             |
+| `multimode_setnextmap`          `<map> <timing> [group] [subgroup]`              | Sets the next map. |
+| `sm_setnextmap`                               | Sets the next map. |
+| `sm_votecancel`                               | Cancel the current MultiMode vote                           |
+| `sm_mmcancelvote`                             | Cancel the current MultiMode vote (ALT)                     |
 
 #### Client Commands
 
