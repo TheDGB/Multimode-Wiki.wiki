@@ -269,6 +269,10 @@ Vote-command executes a command when the map is selected in the vote...
 > [!IMPORTANT]\
 > **Remember that this commands only works with the exact map name; server maps can be easily ignored. Now, for workshop maps, you need to enter the exact map name for it to work, as the gamemode voter only analyzes maps that are actually on the server...**
 
+```"config" "cfghere"```
+
+Config, executes a configuration for that specific group, subgroup or map, an alternative to the "command" variants for executing CFG's.
+
 ```"display" "Name a map here"```
 
 Display, custom display shows a new name of items for voting and in general everything involving the name of the gamemode and the map, removing the name of the map and putting a new custom one...
