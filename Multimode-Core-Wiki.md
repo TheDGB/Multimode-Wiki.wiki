@@ -95,7 +95,7 @@ With the Multimode Core installed in your computer, drop all the necessary files
 └── addons/
     └── sourcemod/
         ├── configs/
-        │   ├── gamemodes.cfg
+        │   ├── mmc_mapcycle.txt
         │   └── countdown.txt
         ├── plugins/
         │   ├── multimode_core.smx
