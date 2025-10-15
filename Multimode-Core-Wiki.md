@@ -301,6 +301,9 @@ MinTime, the real-life time range in which the group, subgroup, or map will be a
 
 MaxTime, outside of this range, the content will be automatically disabled.
 
+> [!IMPORTANT]\
+> **When a group, subgroup or map has exceeded the "maxtime", you need to wait for the next map for the group, subgroup or map to no longer be available...**
+
 ```"maps_invote" "Def"```
 
 Invote item limit of map for votes...
