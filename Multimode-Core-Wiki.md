@@ -6,6 +6,8 @@ Here in this wiki, we will be covering tutorials about the multimode core and qu
 
 This is a utility plugin for Source Mod that recreates the mapchooser/UMC for multimode gamemode selector for multimode servers.
 
+An alternative map chooser for community servers for multi-mode servers.
+
 Inspired by Map Chooser from Source Mode and UMC (Ultimate Map Chooser).
 
 Before using our plugin, please check the plugin compatibility for the following games... Multimode Core only works for games:
