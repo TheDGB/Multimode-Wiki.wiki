@@ -1,11 +1,6 @@
 <h1 align=center>Multimode Core+ Wiki</h1> 
 <div align=center>
 
-![GitHub last commit](https://img.shields.io/github/last-commit/TheDGB/Multimode-Core)
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/TheDGB/Multimode-Core/main)
-![GitHub repo size](https://img.shields.io/github/repo-size/TheDGB/Multimode-Core)
-![GitHub Repo stars](https://img.shields.io/github/stars/TheDGB/Multimode-Core)
-
 </div>
 
 Here in this wiki, we will be covering tutorials about the multimode core and questions about the plugin.
