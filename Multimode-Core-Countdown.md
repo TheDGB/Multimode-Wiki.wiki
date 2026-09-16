@@ -1,4 +1,6 @@
-## Multimode Core Countdown Wiki
+<h1 align=center>Multimode Core Countdown Wiki</h1> 
+<div align=center>
+</div>
 
 We will be covering a new wiki about our new countdown mechanism, which displays messages and events when the end vote is about to happen...
 
@@ -7,19 +9,21 @@ We will be covering a new wiki about our new countdown mechanism, which displays
 
 ## Installing Countdown
 
-When you download the Multimode Core project, you automatically download the cooldowns as well, check your folder if it contains cooldown.txt...
+When you download the Multimode Core project, you automatically download the cooldowns as well, check your folder if it contains multimode_countdown.smx and cooldown.txt...
 
 ```Game Dir/
 └── addons/
     └── sourcemod/
         ├── configs/
         │   └── countdown.txt *NEW*
+        ├── plugins/
+        │   ├── multimode_countdown.smx *NEW*
         ├──────────────────── 
 ```
 
 > ***(Warning: You can change the file type or file name to anything with the command "multimode_countdown_filename", default file name "countdown.txt".)***
 
-If you have this file on the server, you can now use cooldowns!
+If you have this files on the server, you can now use cooldowns!
 
 ## Configuring Multimode Core Countdown
 
